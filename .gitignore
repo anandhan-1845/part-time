@@ -1,0 +1,17 @@
+# Database
+db/*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Uploaded files
+uploads/
+
+# Node
+node_modules/
